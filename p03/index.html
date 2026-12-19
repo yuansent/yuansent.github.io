@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Settlement Anomaly Auditor | ApexCraft</title>
+<meta name="description" content="Offline tool that audits marketplace settlement exports: SKU-level true net profit, return-loss breakdown, and 9 red-flag anomaly checks. $19 one-time, 14-day money-back guarantee.">
+<link rel="canonical" href="https://apexcraftweb.com/p03/">
+<style>body{font-family:-apple-system,'Segoe UI',sans-serif;background:#020617;color:#e2e8f0;max-width:760px;margin:0 auto;padding:48px 24px;line-height:1.7}h1{color:#fff;font-size:32px}h2{color:#fff;margin-top:36px}h3{color:#cbd5e1}a{color:#60a5fa}code{background:#1e293b;padding:2px 6px;border-radius:4px}hr{border-color:#1e293b}footer{margin-top:56px;padding-top:24px;border-top:1px solid #1e293b;color:#94a3b8;font-size:14px}footer a{margin-right:16px}.price{font-size:22px;color:#fff}.brand{color:#94a3b8;letter-spacing:2px;text-transform:uppercase;font-size:13px}</style></head>
+<body>
+<p class="brand">ApexCraft</p>
+<h1>E-Commerce Settlement Anomaly Auditor</h1>
+<p>Marketplace settlement statements bury the real numbers: commissions, logistics, returns, penalties, and the occasional charge that should not be there. This offline tool reads your settlement export and tells you, SKU by SKU, what you actually earned — and flags what looks wrong.</p>
+<p class="price"><strong>Launch price: $19 one-time</strong> (increases to $29 with v1.1)</p>
+<p>One payment. No subscription, no per-seat fees, no usage limits. Covered by a <a href="/p03/refund.html">14-day money-back guarantee</a>, for any reason. See <a href="/p03/pricing.html">Pricing</a> for full details.</p>
+
+<h2>What it does</h2>
+<ul>
+<li><strong>SKU-level true net profit</strong> — after commission, logistics, returns, and your optional product-cost sheet</li>
+<li><strong>Return-loss breakdown by SKU</strong>, so you can see which products returns are quietly eating</li>
+<li><strong>9 red-flag anomaly checks</strong> graded HIGH / MEDIUM / LOW — duplicate charges, payout mismatches, abnormal commission, penalties, negative-profit SKUs, and more</li>
+<li><strong>Multi-language header mapping</strong> for multi-language marketplace settlement exports, including Cyrillic/localized formats and English/Chinese presets; wide-table and ledger layouts auto-detected, plus a generic mode for other marketplace ledgers</li>
+<li><strong>Reports in Markdown, CSV, and JSON</strong>, with a <code>--dry-run</code> preview that writes no files — verify column mapping on your file before trusting the numbers</li>
+</ul>
+
+<h2>Private by design</h2>
+<p>The tool runs 100% offline on your computer: Python 3.10+, standard library only, zero <code>pip install</code>, zero network calls, no telemetry. Your settlement data is never uploaded to us or to any third party. You can read the source code before you run it. Synthetic sample statements and smoke tests are included, so you can verify before using real data.</p>
+
+<h2>How delivery works</h2>
+<p>After checkout you receive a download link for the product ZIP containing the audit engine (<code>scripts/main.py</code> + <code>scripts/auditor.py</code>), sample statements, and documentation. All v1.x updates are included. Sold by ApexCraft; checkout and taxes are handled by Dodo Payments, our merchant of record.</p>
+
+<h2>Requirements and limitations</h2>
+<ul>
+<li>Python 3.10 or newer on Windows, macOS, or Linux</li>
+<li>A settlement export in CSV/TSV, or a standard single-sheet <code>.xlsx</code> file (unencrypted; <code>.xls</code> and multi-sheet workbooks are not supported)</li>
+<li>Single-currency statements: amounts are reported in your file's currency, with no FX conversion</li>
+<li>Built-in header mappings are validated on synthetic samples — run <code>--dry-run</code> first to verify column mapping on your file</li>
+</ul>
+
+<h2>Refunds</h2>
+<p>If it doesn't work for your settlement files, you can get your money back: full refund within 14 days of purchase, for any reason. See our <a href="/p03/refund.html">Refund Policy</a>.</p>
+<hr>
+<p>Informational reconciliation tool only — not accounting, tax, or audit advice. Not affiliated with, endorsed by, or sponsored by any third-party marketplace. All marketplace names are trademarks of their respective owners. Questions: alex@apexcraftweb.com</p>
+<footer><a href="/p03/">Product</a><a href="/p03/pricing.html">Pricing</a><a href="/p03/terms.html">Terms of Service</a><a href="/p03/privacy.html">Privacy Policy</a><a href="/p03/refund.html">Refund Policy</a><p>ApexCraft · apexcraftweb.com/p03/ · alex@apexcraftweb.com · Last updated: December 19, 2026</p></footer>
+</body></html>
